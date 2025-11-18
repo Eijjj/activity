@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block title%}Home{% endblock %}
+
+{% block content %}
+
+    <h1>Payment</h1>
+    <ul>
+        {% for payment in payment %}
+            <hr>
+            <li>{{ payment.payment_id }} - {{ payment.student_id }} - {{ payment.subject_id }} - {{ payment.amount }} - {{ payment.payment_date }}</li>
+            <hr>
+        {% empty %}
+            <li>Empty Data</li>
+        {% endfor %}
+    </ul>
+{% endblock %}

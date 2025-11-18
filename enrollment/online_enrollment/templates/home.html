@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block title%}Home{% endblock %}
+
+{% block content %}
+
+    <h1>Students</h1>
+    <ul>
+        {% for student in student %}
+            <hr>
+            <li>{{ student.student_id }} - {{ student.first_name }} - {{ student.last_name }} - {{ student.email }} - {{ student.date_of_birth }}</li>
+            <hr>
+        {% empty %}
+            <li>Empty Data</li>
+        {% endfor %}
+    </ul>
+{% endblock %}

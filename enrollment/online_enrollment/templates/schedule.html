@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block title%}Home{% endblock %}
+
+{% block content %}
+
+    <h1>Students Schedule</h1>
+    <ul>
+        {% for student_sched in student_schedule %}
+            <hr>
+            <li>{{ student_sched.department_id}} - {{ student_sched.units }} - {{ student_sched.day_of_week }} - {{ student_sched.start_time }} - {{ student_sched.end_time }}</li>
+            <hr>
+        {% empty %}
+            <li>Empty Data</li>
+        {% endfor %}
+    </ul>
+{% endblock %}

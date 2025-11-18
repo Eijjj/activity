@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block title%}Home{% endblock %}
+
+{% block content %}
+
+    <h1>Department</h1>
+    <ul>
+        {% for department in department %}
+            <hr>
+            <li>{{ department.department_id }} - {{ department.head_instructor_id }} - {{ department.email }} - {{ department.office_location }} - {{ department.department_name }}</li>
+            <hr>
+        {% empty %}
+            <li>Empty Data</li>
+        {% endfor %}
+    </ul>
+{% endblock %}
